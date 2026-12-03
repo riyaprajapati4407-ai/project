@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — Roséa Beauty</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo">
+        <span class="brand-mark">R</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Roséa Beauty</span>
+          <span class="brand-tag">Maison de Beauté</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#brands" class="nav-link">Brands</a>
+        <a href="../index.html#shop" class="nav-link">Shop All (30)</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="icon-pill-btn">Log In</a>
+        <a href="cart.html" class="icon-pill-btn">
+          <span>Bag</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-shell">
+      <div class="auth-aside">
+        <div>
+          <span class="eyebrow">Join the Atelier</span>
+          <h2>Create Your Roséa Beauty Profile</h2>
+          <p>Become a member in seconds and unlock curated beauty edits tailored to your favorite makeup, skincare, haircare, and scent rituals.</p>
+          <ul class="auth-perks">
+            <li>10% welcome privilege with code ROSEGOLD10</li>
+            <li>Curated matches from 8 iconic global brands</li>
+            <li>Deluxe rose-gold gift wrap on qualifying bags</li>
+          </ul>
+        </div>
+
+        <div class="auth-demo-box">
+          Already have an account? <a href="login.html" style="color:var(--rose-gold-deep);font-weight:700;text-decoration:underline;">Log in here</a>.
+        </div>
+      </div>
+
+      <div class="auth-form-panel">
+        <h1>Sign Up</h1>
+        <p class="auth-subtitle">Start your luxury beauty journey with Roséa Beauty.</p>
+
+        <form id="signupForm" novalidate>
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input type="text" id="signupName" class="form-control" placeholder="e.g. Elena Rossi" required>
+          </div>
+
+          <div class="form-group">
+            <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" class="form-control" placeholder="elena@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="signupInterest">Primary Beauty Interest</label>
+            <select id="signupInterest" class="form-control">
+              <option value="Makeup">Makeup &amp; Velvet Color</option>
+              <option value="Skincare">Skincare &amp; Serums</option>
+              <option value="Haircare">Haircare &amp; Gloss Rituals</option>
+              <option value="Face Wash">Face Wash &amp; Gentle Cleansers</option>
+              <option value="Lip Care">Lip Care &amp; Tinted Balms</option>
+              <option value="Perfumes">Fine Perfumes &amp; Florals</option>
+              <option value="Beauty Tools">Beauty Tools &amp; Brushes</option>
+              <option value="Bath &amp; Body">Bath &amp; Body Essentials</option>
+            </select>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="signupPassword">Password (min 6 chars)</label>
+              <div class="password-wrap">
+                <input type="password" id="signupPassword" class="form-control" placeholder="Create password" required>
+                <button type="button" class="toggle-pass-btn" data-toggle-pass="signupPassword">Show</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="signupConfirm">Confirm Password</label>
+              <div class="password-wrap">
+                <input type="password" id="signupConfirm" class="form-control" placeholder="Repeat password" required>
+                <button type="button" class="toggle-pass-btn" data-toggle-pass="signupConfirm">Show</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="signupTerms" required>
+              I agree to the Roséa Beauty Terms of Service &amp; Privacy Policy
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Create My Beauty Account</button>
+          <div id="signupFeedback" class="form-feedback"></div>
+        </form>
+
+        <p class="auth-switch">
+          Already a member? <a href="login.html">Log In</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="../javascript/products.js"></script>
+  <script src="../javascript/cart.js"></script>
+  <script src="../javascript/auth.js"></script>
+</body>
+</html>

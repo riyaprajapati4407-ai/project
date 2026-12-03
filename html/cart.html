@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Roséa Beauty</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    Use promo code <span>ROSEGOLD10</span> at checkout for 10% off your entire beauty bag
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo">
+        <span class="brand-mark">R</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Roséa Beauty</span>
+          <span class="brand-tag">Maison de Beauté</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#brands" class="nav-link">Brands</a>
+        <a href="../index.html#shop" class="nav-link">Shop All (30)</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="authNavSlot" style="display:flex;align-items:center;gap:8px;">
+          <a href="login.html" class="icon-pill-btn hide-sm">Log In</a>
+          <a href="signup.html" class="btn btn-primary btn-sm hide-sm">Sign Up</a>
+        </div>
+        <a href="cart.html" class="icon-pill-btn" aria-current="page">
+          <span>Bag</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-panel" id="mobileNavPanel">
+      <div class="mobile-nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#shop">Shop All 30 Products</a>
+        <a href="../index.html#brands">Brands</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+      <div id="mobileAuthSlot"></div>
+    </div>
+  </header>
+
+  <main class="cart-page-section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">Your Beauty Selection</span>
+          <h1 class="section-heading">Shopping Bag</h1>
+        </div>
+        <a href="../index.html#shop" class="btn btn-outline btn-sm">← Continue Shopping</a>
+      </div>
+
+      <div class="cart-page-grid">
+        <div class="cart-table-card" id="cartPageItems"></div>
+        <aside class="cart-summary-card" id="cartPageSummary"></aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:none;">
+        <span>© 2026 Roséa Beauty. All rights reserved.</span>
+        <span>Complimentary rose-gold gift wrap on orders over ₹999</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Order confirmed">
+    <div class="modal-card" style="width:min(480px, 100%);">
+      <button type="button" class="close-circle-btn modal-close-abs" id="closeCheckoutModal" aria-label="Close confirmation">✕</button>
+      <div class="checkout-modal-body">
+        <div class="success-check-circle">✓</div>
+        <span class="eyebrow" style="justify-content:center;margin-bottom:8px;">Order Confirmed</span>
+        <h2 style="font-family:var(--font-display);font-size:2rem;margin-bottom:10px;">Your Glow Is On Its Way</h2>
+        <p id="checkoutOrderSummary" style="font-size:0.94rem;color:var(--ink-soft);margin-bottom:24px;"></p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+          <button type="button" class="btn btn-outline" id="downloadReceiptBtn">Download Receipt</button>
+          <a href="../index.html" class="btn btn-primary">Return to Boutique</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../javascript/products.js"></script>
+  <script src="../javascript/cart.js"></script>
+</body>
+</html>

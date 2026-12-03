@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal — Roséa Beauty</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo">
+        <span class="brand-mark">R</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Roséa Beauty</span>
+          <span class="brand-tag">Admin Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#home" class="nav-link">Storefront</a>
+        <a href="../index.html#shop" class="nav-link">Catalog (30)</a>
+        <a href="cart.html" class="nav-link">Shopping Bag</a>
+        <a href="admin.html" class="nav-link active">Admin Portal</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="../index.html" class="btn btn-outline btn-sm">← Back to Store</a>
+        <button type="button" class="btn btn-primary btn-sm" id="adminLogoutBtn" style="display:none;">Lock
+          Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-page">
+    <!-- Admin Login Gate -->
+    <section id="adminLoginGate" class="container">
+      <div class="admin-login-box">
+        <span class="eyebrow" style="margin-bottom:8px;">Restricted Access</span>
+        <h1 style="font-family:var(--font-display);font-size:2.15rem;margin-bottom:6px;">Admin Access Portal</h1>
+        <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:22px;">
+          Enter your authorized Admin Access ID and Password to manage products, INR pricing, orders, and customer
+          inquiries.
+        </p>
+
+        <form id="adminLoginForm" novalidate>
+          <div class="form-group">
+            <label for="adminAccessId">Admin Access ID</label>
+            <input type="text" id="adminAccessId" class="form-control" placeholder="Enter Admin Access ID"
+              autocomplete="username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="adminPassword">Admin Password</label>
+            <div class="password-wrap">
+              <input type="password" id="adminPassword" class="form-control" placeholder="Enter admin password"
+                autocomplete="current-password" required>
+              <button type="button" class="toggle-pass-btn" id="toggleAdminPass">Show</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Unlock Admin Dashboard</button>
+          <div id="adminLoginFeedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section id="adminDashboard" class="container" style="display:none;">
+      <div class="section-header-row" style="margin-bottom:24px;">
+        <div>
+          <span class="eyebrow">Executive Control</span>
+          <h1 class="section-heading">Roséa Beauty Admin Dashboard</h1>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button type="button" class="btn btn-outline btn-sm" id="exportCatalogCsvBtn">Download Catalog CSV</button>
+          <button type="button" class="btn btn-soft btn-sm" id="resetCatalogBtn">Reset Default 30</button>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="admin-kpi-grid" id="adminKpiGrid"></div>
+
+      <!-- Admin Section Tabs -->
+      <div class="category-tabs" style="margin-bottom:22px;">
+        <button type="button" class="filter-tab active" data-admin-tab="products">Products Catalog</button>
+        <button type="button" class="filter-tab" data-admin-tab="orders">Customer Orders</button>
+        <button type="button" class="filter-tab" data-admin-tab="users">Registered Members</button>
+        <button type="button" class="filter-tab" data-admin-tab="messages">Concierge Messages</button>
+      </div>
+
+      <!-- Tab: Products -->
+      <div id="adminTabProducts">
+        <div class="admin-panel-card">
+          <h3 id="productFormTitle" style="font-family:var(--font-display);font-size:1.55rem;margin-bottom:14px;">Add
+            New Beauty Product</h3>
+          <form id="adminProductForm">
+            <input type="hidden" id="editProductId">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="prodName">Product Name</label>
+                <input type="text" id="prodName" class="form-control" placeholder="e.g. Rosewater Glow Mist" required>
+              </div>
+              <div class="form-group">
+                <label for="prodBrand">Brand</label>
+                <select id="prodBrand" class="form-control" required></select>
+              </div>
+              <div class="form-group">
+                <label for="prodCategory">Category</label>
+                <select id="prodCategory" class="form-control" required>
+                  <option value="Makeup">Makeup</option>
+                  <option value="Skincare">Skincare</option>
+                  <option value="Haircare">Haircare</option>
+                  <option value="Face Wash">Face Wash</option>
+                  <option value="Lip Care">Lip Care</option>
+                  <option value="Perfumes">Perfumes</option>
+                  <option value="Beauty Tools">Beauty Tools</option>
+                  <option value="Bath & Body">Bath &amp; Body</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="prodPrice">Price (INR ₹)</label>
+                <input type="number" id="prodPrice" class="form-control" min="1" placeholder="e.g. 499" required>
+              </div>
+              <div class="form-group">
+                <label for="prodVariant">Variant / Size</label>
+                <input type="text" id="prodVariant" class="form-control" placeholder="e.g. 100 ml • Rose Pink" required>
+              </div>
+              <div class="form-group">
+                <label for="prodBadge">Badge</label>
+                <input type="text" id="prodBadge" class="form-control" placeholder="e.g. New Arrival" value="New">
+              </div>
+              <div class="form-group">
+                <label for="prodImage">Image Path or URL</label>
+                <input type="text" id="prodImage" class="form-control" placeholder="images/products/p1.jpg">
+              </div>
+              <div class="form-group">
+                <label for="prodImageFile">Or Upload Local Image</label>
+                <input type="file" id="prodImageFile" class="form-control" accept="image/*">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="prodNotes">Key Actives / Fragrance Notes</label>
+              <input type="text" id="prodNotes" class="form-control" placeholder="Key Actives: Vitamin C, Rosewater">
+            </div>
+
+            <div class="form-group">
+              <label for="prodDesc">Description</label>
+              <textarea id="prodDesc" class="form-control" placeholder="Describe the formula, finish, and benefits..."
+                required></textarea>
+            </div>
+
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="submit" class="btn btn-primary" id="saveProductBtn">Add Product to Store</button>
+              <button type="button" class="btn btn-soft" id="cancelEditBtn" style="display:none;">Cancel Edit</button>
+            </div>
+            <div id="adminProductFeedback" class="form-feedback"></div>
+          </form>
+        </div>
+
+        <div class="admin-panel-card">
+          <div class="section-header-row" style="margin-bottom:16px;">
+            <h3 style="font-family:var(--font-display);font-size:1.55rem;">Catalog Inventory</h3>
+            <input type="search" id="adminSearchInput" class="form-control" style="max-width:280px;"
+              placeholder="Filter products by name or brand...">
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Photo</th>
+                  <th>Product</th>
+                  <th>Brand</th>
+                  <th>Category</th>
+                  <th>Price (₹)</th>
+                  <th>Badge</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminProductsTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Orders -->
+      <div id="adminTabOrders" style="display:none;">
+        <div class="admin-panel-card">
+          <h3 style="font-family:var(--font-display);font-size:1.55rem;margin-bottom:14px;">Customer Orders</h3>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Date</th>
+                  <th>Items</th>
+                  <th>Total (₹)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="adminOrdersTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Users -->
+      <div id="adminTabUsers" style="display:none;">
+        <div class="admin-panel-card">
+          <h3 style="font-family:var(--font-display);font-size:1.55rem;margin-bottom:14px;">Registered Beauty Members
+          </h3>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Primary Interest</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Messages -->
+      <div id="adminTabMessages" style="display:none;">
+        <div class="admin-panel-card">
+          <h3 style="font-family:var(--font-display);font-size:1.55rem;margin-bottom:14px;">Concierge Contact Messages
+          </h3>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Topic</th>
+                  <th>Message</th>
+                </tr>
+              </thead>
+              <tbody id="adminMessagesTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../javascript/products.js"></script>
+  <script src="../javascript/cart.js"></script>
+  <script src="../javascript/admin.js"></script>
+</body>
+
+</html>

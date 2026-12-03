@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Log In — Roséa Beauty</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo">
+        <span class="brand-mark">R</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Roséa Beauty</span>
+          <span class="brand-tag">Maison de Beauté</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#brands" class="nav-link">Brands</a>
+        <a href="../index.html#shop" class="nav-link">Shop All (30)</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+        <a href="cart.html" class="icon-pill-btn">
+          <span>Bag</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-shell">
+      <div class="auth-aside">
+        <div>
+          <span class="eyebrow">Rose Gold Membership</span>
+          <h2>Welcome Back to Your Beauty Vanity</h2>
+          <p>Sign in to access your saved beauty bag, personalized routine notes, and complimentary express delivery perks.</p>
+          <ul class="auth-perks">
+            <li>Sync your shopping bag across visits</li>
+            <li>VIP early access to seasonal rose-gold drops</li>
+            <li>Complimentary gift wrapping on every order</li>
+          </ul>
+        </div>
+
+        <div class="auth-demo-box">
+          <strong>Quick Demo Account:</strong><br>
+          Email: <code>aria@roseabeauty.com</code><br>
+          Password: <code>RoseGold123</code><br>
+          <button type="button" class="btn btn-soft btn-sm" id="fillDemoAccountBtn" style="margin-top:10px;">Fill Demo Credentials</button>
+        </div>
+      </div>
+
+      <div class="auth-form-panel">
+        <h1>Member Log In</h1>
+        <p class="auth-subtitle">Enter your Roséa Beauty credentials below.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" class="form-control" placeholder="aria@roseabeauty.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-wrap">
+              <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required>
+              <button type="button" class="toggle-pass-btn" data-toggle-pass="loginPassword">Show</button>
+            </div>
+          </div>
+
+          <div class="auth-row-between">
+            <label class="checkbox-label">
+              <input type="checkbox" checked>
+              Keep me signed in
+            </label>
+            <a href="../index.html#contact" style="color:var(--rose-gold-deep);font-weight:600;">Need help?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Log In to Roséa Beauty</button>
+          <div id="loginFeedback" class="form-feedback"></div>
+        </form>
+
+        <p class="auth-switch">
+          New to Roséa Beauty? <a href="signup.html">Create an account</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="../javascript/products.js"></script>
+  <script src="../javascript/cart.js"></script>
+  <script src="../javascript/auth.js"></script>
+</body>
+</html>

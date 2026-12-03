@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roséa Beauty — Luxury Beauty Products &amp; Global Brands</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary Rose-Gold Gift Wrapping &amp; Free Express Shipping on orders over ₹999 • Use code <span>ROSEGOLD10</span> for 10% off
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">R</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Roséa Beauty</span>
+          <span class="brand-tag">Maison de Beauté</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#shop" class="nav-link">Shop All (30)</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="html/admin.html" class="nav-link">Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-search-wrap">
+          <span class="header-search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="search" id="headerSearchInput" class="header-search-input" placeholder="Search 30 products...">
+        </div>
+
+        <div id="authNavSlot" style="display:flex;align-items:center;gap:8px;">
+          <a href="html/login.html" class="icon-pill-btn hide-sm">Log In</a>
+          <a href="html/signup.html" class="btn btn-primary btn-sm hide-sm">Sign Up</a>
+        </div>
+
+        <button type="button" class="icon-pill-btn" data-open-cart aria-label="Open shopping cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="hide-sm">Bag</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-panel" id="mobileNavPanel">
+      <div class="mobile-nav-links">
+        <a href="#home">Home</a>
+        <a href="#brands">Popular Brands</a>
+        <a href="#shop">Shop All 30 Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="html/cart.html">Full Shopping Bag</a>
+        <a href="html/admin.html">Admin Portal</a>
+      </div>
+      <div id="mobileAuthSlot"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Beauty Banner -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <span class="hero-pill">Rose Gold Atelier • Curated Edit</span>
+            <h1 class="hero-title">Luminous Beauty, <em>Elevated</em> in Rose Gold.</h1>
+            <p class="hero-desc">
+              Discover 30 curated essentials across Makeup, Skincare, Haircare, Face Wash, Lip Care, Perfumes, Beauty Tools, and Bath &amp; Body from Mamaearth, Lakmé, Maybelline, SUGAR, Minimalist, Nivea, Joy &amp; more.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#shop" class="btn btn-primary">Shop Now</a>
+              <a href="#brands" class="btn btn-outline">Explore Popular Brands</a>
+            </div>
+            <div class="hero-metrics">
+              <div class="hero-metric">
+                <strong>30+</strong>
+                <span>Curated Beauty Icons</span>
+              </div>
+              <div class="hero-metric">
+                <strong>8</strong>
+                <span>Top Brands &amp; Categories</span>
+              </div>
+              <div class="hero-metric">
+                <strong>100%</strong>
+                <span>Authentic INR Boutique</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media-wrap">
+            <div class="hero-media">
+              <img src="images/hero-beauty.jpg" alt="Luxury pink, white, and rose gold beauty products arrangement">
+            </div>
+            <div class="hero-floating-badge">
+              <div>
+                <h4>Rose-Gold Radiance Collection</h4>
+                <p>Velvet lipsticks, serums, hair elixirs &amp; signature floral scents</p>
+              </div>
+              <a href="#shop" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Beauty Brands -->
+    <section id="brands" class="section section-blush">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Featured Maisons</span>
+            <h2 class="section-heading">Popular Beauty Brands</h2>
+          </div>
+          <p class="section-sub">Click any beauty house below to filter our boutique catalog by your favorite brand.</p>
+        </div>
+
+        <div class="brands-grid" id="brandsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Beauty Categories Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Shop By Ritual</span>
+            <h2 class="section-heading">Eight Beauty Categories</h2>
+          </div>
+          <p class="section-sub">Explore Makeup, Skincare, Haircare, Face Wash, Lip Care, Perfumes, Beauty Tools, and Bath &amp; Body in one rose-gold boutique.</p>
+        </div>
+
+        <div class="categories-grid">
+          <button type="button" class="category-card" data-category-jump="Makeup">
+            <img src="images/cat-makeup.jpg" alt="Luxury pink and rose gold makeup collection">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Makeup</h3>
+              <p>Foundations, mascaras &amp; rose eyeshadow palettes</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Skincare">
+            <img src="images/cat-skincare.jpg" alt="Frosted glass skincare serums and creams">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Skincare</h3>
+              <p>Vitamin C serums, niacinamide &amp; rosewater creams</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Haircare">
+            <img src="images/cat-haircare.jpg" alt="Rose gold hair oil and conditioning treatment">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Haircare</h3>
+              <p>Onion hair oils, bond repair serums &amp; argan masks</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Face Wash">
+            <img src="images/cat-facewash.jpg" alt="Gentle pink facial cleanser and foam wash">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Face Wash</h3>
+              <p>Ubtan glow, salicylic gel &amp; rosewater cleansers</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Lip Care">
+            <img src="images/cat-lipcare.jpg" alt="Tinted pink lip balms and lip care treatments">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Lip Care</h3>
+              <p>Tinted balms, SPF shields &amp; peptide lip treatments</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Perfumes">
+            <img src="images/cat-perfumes.jpg" alt="Crystal rose pink perfume bottle on white satin">
+            <div class="category-overlay">
+              <span>4 Products</span>
+              <h3>Perfumes</h3>
+              <p>Floral eaux de parfum, peony &amp; rose body mists</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Beauty Tools">
+            <img src="images/cat-tools.jpg" alt="Rose gold makeup brushes and beauty blending tools">
+            <div class="category-overlay">
+              <span>3 Products</span>
+              <h3>Beauty Tools</h3>
+              <p>Kabuki brushes, blending sponges &amp; lash curlers</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category-jump="Bath &amp; Body">
+            <img src="images/cat-bathbody.jpg" alt="Nourishing body lotion and rose bath gel bottles">
+            <div class="category-overlay">
+              <span>3 Products</span>
+              <h3>Bath &amp; Body</h3>
+              <p>Shea body milk, honey lotion &amp; rose shower gel</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop All 30 Beauty Products -->
+    <section id="shop" class="section section-blush">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Curated Boutique</span>
+            <h2 class="section-heading">All 30 Beauty Essentials</h2>
+          </div>
+          <p class="section-sub">Search by product name, brand, or ingredient—or filter across all 8 beauty categories with prices in Indian Rupees (₹).</p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="shop-toolbar-top">
+            <div class="category-tabs" role="tablist" aria-label="Product categories">
+              <button type="button" class="filter-tab active" data-cat-tab="All">All (30)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Makeup">Makeup (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Skincare">Skincare (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Haircare">Haircare (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Face Wash">Face Wash (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Lip Care">Lip Care (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Perfumes">Perfumes (4)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Beauty Tools">Beauty Tools (3)</button>
+              <button type="button" class="filter-tab" data-cat-tab="Bath &amp; Body">Bath &amp; Body (3)</button>
+            </div>
+          </div>
+
+          <div class="shop-toolbar-inputs">
+            <div class="search-field-box">
+              <span class="search-field-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </span>
+              <input type="search" id="productSearchInput" placeholder="Search Mamaearth, Lakmé, Maybelline, SUGAR, Minimalist, Nivea, Joy...">
+            </div>
+
+            <select id="brandFilterSelect" class="select-pill" aria-label="Filter by brand"></select>
+
+            <select id="sortSelect" class="select-pill" aria-label="Sort products">
+              <option value="featured">Sort: Featured Edit</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <div id="resultsCountText">Showing <strong>30</strong> of <strong>30</strong> beauty products</div>
+          <div class="active-filters" id="activeFilterChips"></div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-story">
+            <span class="eyebrow">Our Story</span>
+            <h2 class="section-heading">Crafted for Modern Rose-Gold Rituals</h2>
+            <p>
+              Founded by beauty editors and formulation specialists, <strong>Roséa Beauty</strong> brings together the most celebrated luxury beauty houses in one serene digital boutique. Every serum, lipstick, hair elixir, and perfume is sourced directly from authorized ateliers.
+            </p>
+            <p>
+              We believe beauty shopping should feel calm, tactile, and transparent—pairing clean, high-performance formulas with signature pink-and-rose-gold unboxing.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-box">
+                <h4>100% Verified Authenticity</h4>
+                <p>Direct partnerships with every featured luxury maison and lab.</p>
+              </div>
+              <div class="pillar-box">
+                <h4>Clean &amp; Mindful Sourcing</h4>
+                <p>Thoughtfully vetted actives with botanical, cruelty-conscious care.</p>
+              </div>
+              <div class="pillar-box">
+                <h4>Signature Gift Presentation</h4>
+                <p>Every order ships in blush keepsake boxes wrapped in rose-gold ribbon.</p>
+              </div>
+              <div class="pillar-box">
+                <h4>Bespoke Shade Concierge</h4>
+                <p>Complimentary undertone and routine guidance from licensed estheticians.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-showcase">
+            <p class="about-quote">
+              “Luxury beauty isn't about excess—it is the quiet joy of reaching for textures, pigments, and scents that make every morning luminous.”
+            </p>
+            <div style="font-size:0.86rem;color:var(--rose-gold-deep);font-weight:700;margin-bottom:26px;">
+              — Camille Laurent, Creative Director at Roséa Beauty
+            </div>
+            <div class="about-stats">
+              <div class="stat-tile">
+                <strong>4.9★</strong>
+                <span>Average Client Rating</span>
+              </div>
+              <div class="stat-tile">
+                <strong>48h</strong>
+                <span>Express Dispatch</span>
+              </div>
+              <div class="stat-tile">
+                <strong>85k+</strong>
+                <span>Glowing Members</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-blush">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Beauty Concierge</span>
+            <h2 class="section-heading">Get in Touch</h2>
+          </div>
+          <p class="section-sub">Need shade matching, skincare layering tips, or order support? Message our rose-gold beauty specialists anytime.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3 style="font-family:var(--font-display);font-size:1.75rem;margin-bottom:8px;">Visit &amp; Connect</h3>
+            <p style="font-size:0.9rem;color:var(--ink-soft);">Our flagship studio welcomes walk-in shade consultations seven days a week.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <strong>Flagship Boutique</strong>
+                  <span>Linking Road, Bandra West, Mumbai, India</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">✉</div>
+                <div>
+                  <strong>Concierge Email</strong>
+                  <span>concierge@roseabeauty.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">☎</div>
+                <div>
+                  <strong>Client Care Line</strong>
+                  <span>+91 1800-555-0194 • Mon–Sun, 9am–8pm IST</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">✦</div>
+                <div>
+                  <strong>VIP Promo Code</strong>
+                  <span>Enter ROSEGOLD10 in your full bag for 10% savings</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contactName">Your Name</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="e.g. Sophia Bennett" required>
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email Address</label>
+                  <input type="email" id="contactEmail" class="form-control" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactTopic">Inquiry Topic</label>
+                <select id="contactTopic" class="form-control">
+                  <option value="Shade & Routine Advice">Shade &amp; Routine Advice</option>
+                  <option value="Order & Delivery">Order &amp; Delivery</option>
+                  <option value="Brand Partnerships">Brand Partnerships</option>
+                  <option value="Gifting & Events">Gifting &amp; Events</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" class="form-control" placeholder="Tell us about your skin goals, favorite shades, or order question..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message to Concierge</button>
+              <div id="contactFeedback" class="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Map Location -->
+        <div class="contact-map-card">
+          <div class="contact-map-header">
+            <div>
+              <strong style="font-family:var(--font-display);font-size:1.35rem;color:var(--ink);">Roséa Beauty Flagship — Linking Road, Bandra West, Mumbai</strong>
+              <p style="font-size:0.84rem;color:var(--ink-muted);">Open Daily • 10:00 AM – 9:00 PM IST • Shade Consultations &amp; Pickup</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Linking+Road+Bandra+West+Mumbai" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Open in Google Maps
+            </a>
+          </div>
+          <iframe
+            class="contact-map-frame"
+            title="Roséa Beauty Flagship Boutique Location on Google Maps"
+            src="https://maps.google.com/maps?q=Linking%20Road,%20Bandra%20West,%20Mumbai&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <span class="brand-mark">R</span>
+            <span class="brand-wordmark">
+              <span class="brand-name">Roséa Beauty</span>
+              <span class="brand-tag">Maison de Beauté</span>
+            </span>
+          </a>
+          <p>Modern luxury e-commerce destination curated in pink, white, and rose gold for makeup, skincare, haircare, and fine fragrance.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#brands">Popular Brands</a></li>
+            <li><a href="#shop">All 30 Products</a></li>
+            <li><a href="#about">About Roséa</a></li>
+            <li><a href="#contact">Contact Concierge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Account &amp; Bag</h4>
+          <ul>
+            <li><a href="html/cart.html">Shopping Cart</a></li>
+            <li><a href="html/login.html">Member Log In</a></li>
+            <li><a href="html/signup.html">Create Account</a></li>
+            <li><a href="html/admin.html">Admin Portal</a></li>
+            <li><a href="#shop">Skincare &amp; Makeup</a></li>
+            <li><a href="#shop">Haircare &amp; Perfumes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Join the Rose Club</h4>
+          <p style="font-size:0.84rem;color:rgba(249,232,237,0.75);">Receive early access to limited rose-gold drops and private beauty masterclasses.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Roséa Beauty. All rights reserved.</span>
+        <span>Pink, White &amp; Rose Gold Curated Beauty Store</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>Your Beauty Bag (<span data-cart-count>0</span>)</h3>
+      <button type="button" class="close-circle-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+    <div class="shipping-progress">
+      <div id="shippingProgressText">Complimentary shipping on orders over <strong>₹999</strong></div>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressFill" style="width:0%"></div>
+      </div>
+    </div>
+    <div class="drawer-body" id="cartDrawerBody"></div>
+    <div class="drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-overlay" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-card">
+      <button type="button" class="close-circle-btn modal-close-abs" id="closeQuickViewBtn" aria-label="Close quick view">✕</button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Order confirmed">
+    <div class="modal-card" style="width:min(480px, 100%);">
+      <button type="button" class="close-circle-btn modal-close-abs" id="closeCheckoutModal" aria-label="Close confirmation">✕</button>
+      <div class="checkout-modal-body">
+        <div class="success-check-circle">✓</div>
+        <span class="eyebrow" style="justify-content:center;margin-bottom:8px;">Order Confirmed</span>
+        <h2 style="font-family:var(--font-display);font-size:2rem;margin-bottom:10px;">Your Glow Is On Its Way</h2>
+        <p id="checkoutOrderSummary" style="font-size:0.94rem;color:var(--ink-soft);margin-bottom:24px;"></p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+          <button type="button" class="btn btn-outline" id="downloadReceiptBtn">Download Receipt</button>
+          <button type="button" class="btn btn-primary" id="checkoutDoneBtn">Continue Exploring</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="javascript/products.js"></script>
+  <script src="javascript/cart.js"></script>
+  <script src="javascript/main.js"></script>
+</body>
+</html>
